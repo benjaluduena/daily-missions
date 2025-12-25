@@ -1,0 +1,141 @@
+{
+    "missions": {
+        "water": [
+            {
+                "title": "Bebe un vaso de agua",
+                "description": "Comienza el día hidratándote",
+                "difficulty": "easy"
+            },
+            {
+                "title": "Toma 500ml de agua",
+                "description": "Medio litro para mantenerte hidratado",
+                "difficulty": "easy"
+            },
+            {
+                "title": "Completa 1L de agua",
+                "description": "Alcanza el primer litro del día",
+                "difficulty": "medium"
+            },
+            {
+                "title": "Bebe agua con limón",
+                "description": "Añade un toque cítrico a tu hidratación",
+                "difficulty": "easy"
+            },
+            {
+                "title": "Llena tu botella de agua",
+                "description": "Prepárate para estar hidratado todo el día",
+                "difficulty": "easy"
+            }
+        ],
+        "movement": [
+            {
+                "title": "Estira 5 minutos",
+                "description": "Un estiramiento suave para despertar el cuerpo",
+                "difficulty": "easy"
+            },
+            {
+                "title": "Camina 10 minutos",
+                "description": "Una vuelta corta para activarte",
+                "difficulty": "easy"
+            },
+            {
+                "title": "Haz 10 sentadillas",
+                "description": "Activa tus piernas con este ejercicio simple",
+                "difficulty": "medium"
+            },
+            {
+                "title": "Sube escaleras",
+                "description": "Usa las escaleras en vez del ascensor hoy",
+                "difficulty": "medium"
+            },
+            {
+                "title": "Baila una canción",
+                "description": "Pon tu canción favorita y muévete",
+                "difficulty": "easy"
+            }
+        ],
+        "emotional": [
+            {
+                "title": "Respira profundo 3 veces",
+                "description": "Pausa y respira conscientemente",
+                "difficulty": "easy"
+            },
+            {
+                "title": "Escribe 3 cosas que agradeces",
+                "description": "Un momento de gratitud",
+                "difficulty": "easy"
+            },
+            {
+                "title": "Llama a alguien que quieres",
+                "description": "Conecta con alguien importante",
+                "difficulty": "medium"
+            },
+            {
+                "title": "Medita 5 minutos",
+                "description": "Un momento de calma y presencia",
+                "difficulty": "medium"
+            },
+            {
+                "title": "Escucha tu canción favorita",
+                "description": "Date un momento de alegría",
+                "difficulty": "easy"
+            }
+        ],
+        "productivity": [
+            {
+                "title": "Ordena tu escritorio",
+                "description": "Un espacio ordenado, mente ordenada",
+                "difficulty": "easy"
+            },
+            {
+                "title": "Escribe 1 tarea para mañana",
+                "description": "Planifica algo pequeño",
+                "difficulty": "easy"
+            },
+            {
+                "title": "Lee 10 páginas",
+                "description": "Avanza en tu lectura actual",
+                "difficulty": "medium"
+            },
+            {
+                "title": "Responde un email pendiente",
+                "description": "Libera esa bandeja de entrada",
+                "difficulty": "medium"
+            },
+            {
+                "title": "Haz tu cama",
+                "description": "Empieza el día con un logro",
+                "difficulty": "easy"
+            }
+        ],
+        "gym": [
+            {
+                "title": "Completa tu rutina de gym",
+                "description": "Termina el entrenamiento del día",
+                "difficulty": "hard"
+            },
+            {
+                "title": "Haz 3 series de un ejercicio",
+                "description": "Un mini entrenamiento",
+                "difficulty": "medium"
+            },
+            {
+                "title": "Calienta antes de entrenar",
+                "description": "Prepara tu cuerpo para el ejercicio",
+                "difficulty": "easy"
+            }
+        ]
+    },
+    "journalQuestions": [
+        "¿Qué fue lo mejor de hoy?",
+        "¿Qué aprendiste hoy?",
+        "¿Qué necesitabas hoy?",
+        "¿Qué te hizo sonreír?",
+        "¿Qué harías diferente mañana?",
+        "¿Qué te dio energía hoy?",
+        "¿Por qué estás agradecido/a?",
+        "¿Qué lograste hoy?",
+        "¿Cómo te cuidaste hoy?",
+        "¿Qué te sorprendió hoy?"
+    ]
+}
